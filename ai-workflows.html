@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI workflows · Jenny Teoh</title>
+<meta name="description" content="The AI workflows Jenny Teoh built for her marketing team: competitor ad remixing, compliance checks and automated reporting.">
+<meta property="og:title" content="AI workflows · Jenny Teoh">
+<meta property="og:description" content="The AI workflows Jenny Teoh built for her marketing team: competitor ad remixing, compliance checks and automated reporting.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css?v=2">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <div class="wrap top-in">
+    <a href="index.html" class="logo">Jenny Teoh</a>
+    <nav class="top-nav" aria-label="Main">
+      <button type="button" class="mm-btn" aria-expanded="false" aria-controls="mm">Work <svg aria-hidden="true" width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 4.5 6 8l3.5-3.5"/></svg></button>
+      <a href="about.html">About</a>
+      <a href="references.html">References</a>
+      <a href="Jenny-Teoh-Resume.pdf" target="_blank" rel="noopener">Resume</a>
+      <a href="#contact" class="nav-cta">Contact</a>
+    </nav>
+    <button type="button" class="burger" aria-expanded="false" aria-controls="mm" aria-label="Menu"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M3 7h16M3 15h16"/></svg></button>
+  </div>
+  <div class="mm" id="mm" hidden>
+    <div class="wrap mm-in">
+      <div><p class="mm-h">Case studies</p><a href="folly.html"><b>Folly: retention doubled</b><span>460 → 1,887 active subscriptions</span></a><a href="melt.html"><b>Melt: a prescription launch</b><span>392 paid deposits before launch</span></a><a href="circledna.html"><b>CircleDNA: CAC down 37%</b><span>Margin up 104% on 26% less spend</span></a></div>
+      <div><p class="mm-h">By skill</p><div class="mm-two"><a href="paid-media.html"><b>Paid media</b><span>Meta, Google, TikTok</span></a><a href="email-lifecycle.html"><b>Email &amp; lifecycle</b><span>Klaviyo, retention, copy</span></a><a href="landing-pages.html"><b>Landing pages &amp; CRO</b><span>PDPs, quizzes, rebuilds</span></a><a href="ai-workflows.html" aria-current="page"><b>AI workflows</b><span>Creative, compliance, reporting</span></a></div></div>
+      <div><p class="mm-h">By brand</p><a href="folly.html" class="mm-row"><b>Folly Nutrition</b><span>2026 to now</span></a><a href="melt.html" class="mm-row"><b>Melt</b><span>2026 to now</span></a><a href="early-access.html" class="mm-row"><b>Journi early-access brands</b><span>2026</span></a><a href="circledna.html" class="mm-row"><b>CircleDNA</b><span>2023 to 2026</span></a><a href="kuvings.html" class="mm-row"><b>Kuvings Malaysia</b><span>2020 to 2023</span></a></div>
+      <div class="mm-more"><a href="about.html">About</a><a href="references.html">References</a><a href="Jenny-Teoh-Resume.pdf" target="_blank" rel="noopener">Resume</a><a class="pbtn" href="#contact">Contact</a></div>
+    </div>
+  </div>
+</header>
+<main id="main">
+<section class="phero" style="background:var(--bg-alt);padding-bottom:6px"><div class="wrap"><p class="crumb"><a href="index.html">Work</a> / AI workflows</p><h1>The AI workflows my team runs on</h1></div></section><section class="section alt b-workflow" style="padding-top:0"><div class="wrap">
+    <p class="lede">I built the shared Claude skill set and plugin that the CEO, the head of marketing and the creative team all work from. The main one turns competitors' winning statics into on-brand, compliant ads inside Figma, and anyone can run it with one prompt: <span class="code">“run today's daily remix”</span>.</p>
+    <dl class="stats bstats accent"><div><dt>200</dt><dd>static ads a week, up from 50–100</dd></div><div><dt>US$8K</dt><dd>a month: the copywriter cost it replaced</dd></div><div><dt>2 hrs</dt><dd>a day of manual reporting, now automated</dd></div><div><dt>100%</dt><dd>of ads checked against Meta, FTC and LegitScript rules</dd></div></dl>
+    <p class="note">The daily CEO report and the Folly morning brief now post to Slack on their own. They pull from Shopify, Meta, Google, GA4 and Skio, and flag winning and losing creative every morning.</p>
+    <ol class="flow">
+      <li><b>Scout</b><span>Pull long-running competitor statics from Motion and the Meta Ads Library, score them, and add new concepts from the last 7 days.</span></li>
+      <li><b>Shortlist in Figma</b><span>Auto-build a scout board grouped by buyer, with days live, variant count and the hook for each ad.</span></li>
+      <li><b>Deconstruct</b><span>Keep the layout and hook mechanism. Replace the palette, product and copy. Drop any claims.</span></li>
+      <li><b>Copy + compliance</b><span>Write the copy per buyer within tight limits, check every line against the brand's ad-compliance rules, and tag it SAFE or EDGE.</span></li>
+      <li><b>Human approval</b><span>Copy cards land in Figma. Nothing gets generated until the copy is approved.</span></li>
+      <li><b>Imagery</b><span>Real product photos only. AI is used for empty background scenes driven by real references.</span></li>
+      <li><b>Assemble + QA</b><span>Feed and story sizes are built in Figma, then screenshot-checked against an anti-“AI look” checklist.</span></li>
+      <li><b>Feedback loop</b><span>Reviewers leave <span class="code">FIX:</span> notes on the canvas. The workflow applies them and marks each one <span class="code">DONE</span>.</span></li>
+    </ol>
+    <figure class="wide-fig">
+      <div class="scroller short"><img src="images/workflow/scout-board.webp" alt="Figma scout board" loading="lazy" width="1600" height="1761"></div>
+      <figcaption>A scout board, built automatically in Figma: competitor statics grouped by buyer, scored and annotated.</figcaption>
+    </figure>
+    <div class="stack"><p class="label">Stack</p><div class="chips"><span>Claude (custom skills)</span><span>Figma</span><span>Motion</span><span>Meta Ads Library</span><span>Higgsfield</span><span>Framer</span><span>Replo</span><span>Klaviyo</span></div></div>
+  </div></section><section class="brand tight " style="--b:#5A3220;--bt:#F3E7DF"><div class="wrap"><h3 class="blk" style="margin-top:0">Ads made with my AI workflow</h3>
+    <div class="grid g5">
+      <figure class="card" data-full="images/ads/tried-the-shots.webp"><img src="images/ads/tried-the-shots.webp" alt="" loading="lazy" width="900" height="1125"><figcaption><b>Switcher</b>Comparison card</figcaption></figure>
+      <figure class="card" data-full="images/ads/hand-pinch.webp"><img src="images/ads/hand-pinch.webp" alt="" loading="lazy" width="900" height="1125"><figcaption><b>Professional</b>Product hero</figcaption></figure>
+      <figure class="card" data-full="images/ads/close-the-tabs.webp"><img src="images/ads/close-the-tabs.webp" alt="" loading="lazy" width="900" height="1125"><figcaption><b>Oral seeker</b>Browser-tabs mock</figcaption></figure>
+      <figure class="card" data-full="images/ads/translate-thinking.webp"><img src="images/ads/translate-thinking.webp" alt="" loading="lazy" width="900" height="1125"><figcaption><b>Professional</b>Translate-app mock</figcaption></figure>
+      <figure class="card" data-full="images/ads/translate-wondering.webp"><img src="images/ads/translate-wondering.webp" alt="" loading="lazy" width="900" height="1125"><figcaption><b>Oral seeker</b>Same frame, new buyer</figcaption></figure>
+    </div>
+    <p class="note">The rule I design to: someone who has never heard of the product should get it in 3 seconds, so “GLP-1 Chocolate” is always bigger than the logo. Each ad tests one buyer or one benefit.</p>
+
+    </div></section><section class="cta-band"><div class="wrap"><p>Want this in your team? Let's talk.</p><div><div><a class="pbtn" href="mailto:jennyteoh1612@gmail.com">Email me</a><a class="pbtn line" href="paid-media.html">Back to paid media →</a></div></div></div></section>
+<section id="contact" class="section contact">
+  <div class="wrap">
+    <h2>Let's talk growth.</h2>
+    <p>Open to growth and performance marketing roles at DTC, e-commerce and telehealth brands.</p>
+    <p class="contact-email"><a href="mailto:jennyteoh1612@gmail.com">jennyteoh1612@gmail.com</a></p>
+    <p class="contact-meta">Kuala Lumpur · remote, UTC+8</p>
+    <div class="contact-links"><a class="btn" href="mailto:jennyteoh1612@gmail.com">Email me</a><a class="btn ghost" href="Jenny-Teoh-Resume.pdf" target="_blank" rel="noopener">View CV (PDF)</a></div>
+    <p class="fine">Work shown was created in my in-house role. Brand names and logos belong to their owners. Results are from campaigns I ran.</p>
+  </div>
+</section>
+</main>
+<div class="lightbox" id="lb" hidden><img alt=""><button aria-label="Close">×</button></div>
+<script src="site.js?v=2"></script>
+</body>
+</html>
